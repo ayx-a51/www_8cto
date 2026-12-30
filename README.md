@@ -24,6 +24,7 @@ repository is what is served.
 | `img/`               | art and screens from the app, resized for the web     |
 | `tool/site_images.py`| makes everything in `img/` from the app's files       |
 | `tool/og_base.png`   | the social preview without a tagline, for the `og` step |
+| `offers.json`        | read by the app in its parents' area: the days on which 8ctoMath+ costs less in the stores; `"offers": []` when there are none. It stays here, also when empty |
 | `CNAME`              | `8cto.net`, the Pages custom domain                   |
 | `.nojekyll`          | serve the files as they are, no Jekyll pass           |
 
