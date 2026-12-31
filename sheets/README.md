@@ -25,6 +25,11 @@ python3 tool/sheet_pages.py --check  # the pages are up to date
 node tool/test_sheets.mjs            # the answers are right, and everything fits
 ```
 
+Then look at the print preview, on A4 and on US Letter, in Chrome and in
+Safari: each sheet is one page and its answers the second, the station card is
+two pages. Safari sets text larger than Chrome does, so a line that just fits in
+one can wrap in the other. A push to `main` puts the pages live.
+
 The test doesn't ask the generator for the answers. It takes what is drawn
 (the bricks, the angles of the hands, the coins) and calculates from that.
 
