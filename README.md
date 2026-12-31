@@ -11,6 +11,9 @@ repository is what is served.
 
 | path                 | what it is                                            |
 |----------------------|-------------------------------------------------------|
+| `worksheets/`, `de/arbeitsblaetter/`, `es/fichas/`, `fr/fiches/` | the practice sheets, six pages per language, written by `tool/sheet_pages.py` (see `sheets/README.md`) |
+| `sheets/`            | what those pages share: the generator, the drawing, the words, the styles |
+| `sitemap-sheets.xml` | their addresses, in all four languages                |
 | `index.html`         | the landing page; its CSS is inline, in one `<style>` |
 | `privacy.html`       | privacy policy — the app's `kPrivacyUrl` target       |
 | `data_deletion.html` | data deletion policy                                  |
@@ -24,9 +27,6 @@ repository is what is served.
 | `img/`               | art and screens from the app, resized for the web     |
 | `tool/site_images.py`| makes everything in `img/` from the app's files       |
 | `tool/og_base.png`   | the social preview without a tagline, for the `og` step |
-| `worksheets/`, `de/arbeitsblaetter/`, `es/fichas/`, `fr/fiches/` | the practice sheets, six pages per language, written by `tool/sheet_pages.py` (see `sheets/README.md`) |
-| `sheets/`            | what those pages share: the generator, the drawing, the words, the styles |
-| `sitemap-sheets.xml` | their addresses, in all four languages                |
 | `CNAME`              | `8cto.net`, the Pages custom domain                   |
 | `.nojekyll`          | serve the files as they are, no Jekyll pass           |
 
