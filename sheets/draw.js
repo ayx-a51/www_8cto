@@ -89,9 +89,10 @@
     return m < 30 ? now + " y " + say[m] : next + " menos " + say[60 - m];
   }
 
-  function digits(minutes, lang) {
+  function digits(minutes, lang, day) {
     var h = Math.floor(minutes / 60), m = ("0" + minutes % 60).slice(-2);
     if (lang === "fr") return h + N + "h" + N + m;
+    if (lang === "en" && day) h = ("0" + h).slice(-2);   // 03:30 on the 24-hour clock
     return h + ":" + m + (lang === "de" ? N + "Uhr" : "");
   }
   // on the twelve-hour face twelve is twelve, not nought
@@ -139,7 +140,7 @@
       out.push(text(X, (all.length > 1 ? 48 : 50.5) + i * 5.6, l, 4.5, { weight: 500 }));
     });
     out.push(body({ x: X, y: 57, w: R - X, h: H - 57 - 15 }));
-    out.push('<g class="foot">' + text(X, H - 8.5, "8cto.net", 3.3, { fill: SOFT }) +
+    out.push('<g class="sheet-foot">' + text(X, H - 8.5, "8cto.net", 3.3, { fill: SOFT }) +
       text(R, H - 8.5, w.sheet + " " + sheet.seed, 3.3, { fill: SOFT, at: "end" }) + "</g>");
     var label = (o.solved ? w.solutions + colon : "") + k.title + ", " + heading(sheet, lang) + ", " + w.sheet + " " + sheet.seed;
     return '<svg xmlns="http://www.w3.org/2000/svg" class="page" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + esc(label) + '">' +
@@ -251,7 +252,7 @@
           out.push(text(at.cx, y, faceTime(c, lang), 5.4, { at: "middle", weight: 600, cls: "given" }));
         } else if (solved) {
           var says = sheet.task === "words" ? inWords(c.h, c.m, lang) :
-            sheet.task === "both" ? digits(c.early, lang) + "  /  " + digits(c.late, lang) : faceTime(c, lang);
+            sheet.task === "both" ? digits(c.early, lang, true) + "  /  " + digits(c.late, lang, true) : faceTime(c, lang);
           out.push(text(at.cx, y, says, says.length > 22 ? 4 : 4.8, { at: "middle", weight: 700, fill: ANSWER, cls: "answer" }));
         } else if (sheet.task === "words") {
           out.push(line(at.cx - 26, y + 0.8, at.cx + 26, y + 0.8));
@@ -404,7 +405,7 @@
         var v = r === 0 && c === 0 ? w.times : r === 0 ? sheet.across[c - 1] : c === 0 ? sheet.tables[r - 1] : sheet.cells[r - 1][c - 1];
         out += box(x, y, cw, ch, { r: 0, fill: head ? "#EEF7FA" : "#fff", stroke: LINE, w: 0.35 });
         if (head || o.solved) {
-          out += text(x + cw / 2, y + ch / 2 + 2, v, 5.6, { at: "middle", weight: head ? 700 : 600, fill: head ? INK : ANSWER, cls: head ? "head" : "answer" });
+          out += text(x + cw / 2, y + ch / 2 + 2, v, 5.6, { at: "middle", weight: head ? 700 : 600, fill: head ? INK : ANSWER, cls: head ? "axis" : "answer" });
         }
       }
       return out;

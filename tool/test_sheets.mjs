@@ -3,6 +3,7 @@
    from what is drawn on the page rather than from the engine's own numbers,
    so a mistake in either shows. Pass a number for more rounds. */
 import { createRequire } from "node:module";
+import { readFileSync } from "node:fs";
 const require = createRequire(import.meta.url);
 const E = require("../sheets/engine.js"), D = require("../sheets/draw.js"), W = require("../sheets/words.js");
 
@@ -17,8 +18,8 @@ function texts(svg, cls) {
   while ((m = re.exec(svg))) if (!cls || m[1].includes(`class="${cls}"`)) out.push(m[2].replace(/\u00a0/g, " "));
   return out;
 }
-const body = (svg) => svg.split('<g class="foot">')[0];
-const groups = (svg) => svg.split('<g class="foot">')[0].split("<g>").slice(1);
+const body = (svg) => svg.split('<g class="sheet-foot">')[0];
+const groups = (svg) => svg.split('<g class="sheet-foot">')[0].split("<g>").slice(1);
 
 /* Everything drawn is on the page, inside its margins. Text widths are
    estimated: a sentence of Fredoka runs at .46em a letter. */
@@ -112,7 +113,7 @@ for (const level of [1, 2, 3, 4, 5]) for (const task of ["read", "words", "draw"
       const mm = String(m).padStart(2, "0"), sep = l === "fr" ? " h " : ":", uhr = l === "de" ? " Uhr" : "";
       const answer = texts(g[i], task === "draw" ? "given" : "answer")[0];
       const want = task === "words" ? D.inWords(h, m, l).replace(/\u00a0/g, " ") :
-        task === "both" ? `${h % 12}${sep}${mm}${uhr}  /  ${(h % 12) + 12}${sep}${mm}${uhr}` : `${h}${sep}${mm}${uhr}`;
+        task === "both" ? `${l === "en" ? String(h % 12).padStart(2, "0") : h % 12}${sep}${mm}${uhr}  /  ${(h % 12) + 12}${sep}${mm}${uhr}` : `${h}${sep}${mm}${uhr}`;
       ok(answer === want, `clock ${l} ${task} #${seed}: ${answer} but the hands say ${want}`);
       ok(!texts(b[i], "answer").length, "clocks: no answer on the sheet");
       if (task === "draw") ok(!/class="(hour|minute)"/.test(b[i]), "clocks: no hands on a sheet to draw on");
@@ -170,7 +171,7 @@ for (const cur of Object.keys(E.MONEY)) for (const v of [...E.MONEY[cur].coins.m
 // ---------------------------------------------------------- times tables
 
 for (const which of [...Object.values(E.TABLES), [7], [1], [12], [6, 7, 8, 9]]) for (const task of ["times", "gap", "share", "mix"]) for (const seed of seeds(ROUNDS)) {
-  const l = LANGS[seed % 4], s = E.tables(which, task, seed), g = groups(D.draw(s, l, { solved: true })), b = groups(D.draw(s, l, {}));
+  const l = LANGS[seed % 4], s = E.tables(which, task, seed, W[l].upTo), g = groups(D.draw(s, l, { solved: true })), b = groups(D.draw(s, l, {}));
   ok(g.length === 40, "tables: forty");
   g.forEach((x, i) => {
     const all = texts(x); // a sign b = c, in the order they are drawn
@@ -178,13 +179,17 @@ for (const which of [...Object.values(E.TABLES), [7], [1], [12], [6, 7, 8, 9]]) 
     const share = sign === W[l].share;
     ok(share ? +a === +y * +c : +a * +y === +c, `tables ${l} #${seed}: ${all.join(" ")}`);
     ok(which.some((t) => [+a, +y, +c].includes(t)), "tables: from the chosen ones");
+    const other = share ? [+y, +c] : [+a, +y], max = W[l].upTo || 10;
+    ok(other.some((n, k) => which.includes(n) && other[1 - k] <= max), `tables ${l}: no further than ${max}`);
     ok(texts(x, "answer").length === 1 && texts(b[i]).length === 4 && !texts(b[i], "answer").length, "tables: one blank each");
   });
 }
 for (const which of Object.values(E.TABLES)) {
-  const s = E.grid(which, 1), svg = D.draw(s, "de", { solved: true }), head = texts(svg, "head"), ans = texts(svg, "answer").map(Number);
-  which.forEach((t, r) => { for (let i = 1; i <= 10; i++) ok(ans[r * 10 + i - 1] === t * i, "grid"); });
-  ok(head.length === 1 + 10 + which.length && !texts(D.draw(s, "de", {}), "answer").length, "grid: heads");
+  for (const max of [10, 12]) {
+  const s = E.grid(which, 1, max), svg = D.draw(s, "de", { solved: true }), head = texts(svg, "axis"), ans = texts(svg, "answer").map(Number);
+  which.forEach((t, r) => { for (let i = 1; i <= max; i++) ok(ans[r * max + i - 1] === t * i, "grid"); });
+  ok(ans.length === which.length * max && head.length === 1 + max + which.length && !texts(D.draw(s, "de", {}), "answer").length, "grid: heads");
+  }
 }
 
 // ----------------------------------------------- every sheet fits its page
@@ -194,9 +199,16 @@ for (const l of LANGS) for (const letter of [false, true]) for (const solved of 
   for (const v of [1, 2, 3, 4, 5, 6]) onPage(D.draw(E.pyramids(v, seed), l, o), `${at} pyramids ${v}`);
   for (const v of [1, 2, 3, 4, 5]) for (const t of ["read", "words", "draw", "both"]) if (t !== "words" || v < 5) onPage(D.draw(E.clocks(v, t, seed), l, o), `${at} clocks ${v} ${t}`);
   for (const cur of W[l].currencies) for (const v of [1, 2, 3, 4]) for (const t of ["count", "change", "make"]) onPage(D.draw(E.money(v, t, cur, seed), l, o), `${at} money ${cur} ${v} ${t}`);
-  for (const t of ["times", "gap", "share", "mix"]) onPage(D.draw(E.tables([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], t, seed), l, o), `${at} tables ${t}`);
-  onPage(D.draw(E.grid([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], seed), l, o), `${at} grid`);
+  for (const t of ["times", "gap", "share", "mix"]) onPage(D.draw(E.tables([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], t, seed, W[l].upTo), l, o), `${at} tables ${t}`);
+  onPage(D.draw(E.grid([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], seed, W[l].upTo), l, o), `${at} grid`);
 }
+
+// ------------------------------ the page's styles leave the sheets alone
+// (a print rule for the page's own ".head" once took the grid's numbers along)
+
+const css = readFileSync(new URL("../sheets/sheets.css", import.meta.url), "utf8");
+for (const src of ["draw.js"]) for (const m of readFileSync(new URL(`../sheets/${src}`, import.meta.url), "utf8").matchAll(/(?:cls: (?:head \? )?|class=)"([a-z -]+)"(?: : "([a-z]+)")?/g))
+  for (const name of [m[1], m[2]].filter(Boolean)) ok(!new RegExp(`\\.${name}(?![\\w-])`).test(css), `class ${name} on a sheet is styled by the page`);
 
 console.log(`${checks} checks, ${fails} failed`);
 process.exit(fails ? 1 : 0);

@@ -202,13 +202,13 @@
     EUR: {
       step: 1,
       coins: [[1, 16.25, "copper"], [2, 18.75, "copper"], [5, 21.25, "copper"], [10, 19.75, "brass"],
-        [20, 22.25, "brass"], [50, 24.25, "brass"], [100, 23.25, "ring"], [200, 25.75, "gnir"]],
+        [20, 22.25, "brass"], [50, 24.25, "brass"], [100, 23.25, "gnir"], [200, 25.75, "ring"]],
       notes: [500, 1000, 2000, 5000, 10000, 20000]
     },
     GBP: {
       step: 1,
       coins: [[1, 20.3, "copper"], [2, 25.9, "copper"], [5, 18], [10, 24.5], [20, 21.4, "seven"],
-        [50, 27.3, "seven"], [100, 23.43, "ring"], [200, 28.4, "gnir"]],
+        [50, 27.3, "seven"], [100, 23.43, "gnir"], [200, 28.4, "gnir"]],
       notes: [500, 1000, 2000, 5000]
     },
     USD: {
@@ -313,10 +313,10 @@
 
   /* a × b = c. ask names the number left blank. task: "times", "gap" (one
      of the factors is missing), "share" (division) or "mix" of the three. */
-  function tables(which, task, seed) {
+  function tables(which, task, seed, upTo) {
     var d = dice(seed), pool = [], seen = {}, items = [];
     which.forEach(function (t) {
-      for (var i = 1; i <= 10; i++) {
+      for (var i = 1; i <= (upTo || 10); i++) {
         [[t, i], [i, t]].forEach(function (p) {
           var k = p[0] + "x" + p[1];
           if (!seen[k]) { seen[k] = true; pool.push(p); }
@@ -337,12 +337,15 @@
     return { kind: "tables", tables: which, task: task, seed: seed, items: items };
   }
 
-  // the grid to fill in: the chosen tables down the side, 1 to 10 across
-  function grid(which, seed) {
+  // the grid to fill in: the chosen tables down the side, 1 to 10 across, or
+  // as far as the language's schools go (English: 12)
+  function grid(which, seed, upTo) {
+    var across = [];
+    for (var i = 1; i <= (upTo || 10); i++) across.push(i);
     return {
-      kind: "grid", tables: which, seed: seed, across: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      kind: "grid", tables: which, seed: seed, across: across,
       cells: which.map(function (t) {
-        return [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function (i) { return t * i; });
+        return across.map(function (i) { return t * i; });
       })
     };
   }

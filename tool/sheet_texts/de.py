@@ -3,20 +3,20 @@
 T = {
     "nav": "Arbeitsblätter",
     "crumb": "Arbeitsblätter",
-    "about": 'Gemacht vom Entwickler von <a href="{home}">8ctoMath</a>, einem Rechenrennen für Kinder bei Google Play.',
+    "about": 'Gemacht vom Entwickler von <a href="{home}">8ctoMath</a>, einer Rechen-App für Kinder, gratis bei Google Play.',
     "more": "Weitere Blätter",
     "noscript": "Die Blätter entstehen in deinem Browser und brauchen dafür JavaScript. Es wird nichts verschickt.",
     "print": "Drucken",
     "privacy": "Datenschutz", "logo": "8ctoMath-Logo", "language": "Sprache: Deutsch",
     "tiles": {
-        "pyramids": ("Zahlenmauern", "Plus und Minus von 10 bis 1000, mit Lücken und Knobelmauern."),
+        "pyramids": ("Zahlenmauern", "Plus und Minus bis 10, 20, 100 oder 1000, mit Lücken und Knobelmauern."),
         "clocks": ("Die Uhr lesen", "Uhrzeiten ablesen, Zeiger einzeichnen, in Worten schreiben."),
         "money": ("Rechnen mit Geld", "Franken und Euro: zählen, Rückgeld ausrechnen, Münzen zeichnen."),
         "tables": ("Einmaleins", "Reihen auswählen: malnehmen, teilen, Lücken füllen, Tafel ausfüllen."),
         "card": ("Postenkarte für die Klasse", "Ein Einmaleins-Posten für zehn Minuten, mit einem Zettel für jedes Kind."),
     },
     "hub": {
-        "title": "Mathe-Arbeitsblätter gratis, mit Lösungen und immer neu | 8ctoMath",
+        "title": "Mathe-Arbeitsblätter zum Ausdrucken: gratis und mit Lösungen | 8ctoMath",
         "desc": "Arbeitsblätter zum Ausdrucken: Zahlenmauern, Uhrzeit, Geld und Einmaleins. Jedes Blatt ist neu und hat eine Lösungsseite. Gratis und ohne Anmeldung.",
         "h1": "Mathe-Arbeitsblätter, die nie ausgehen",
         "intro": "Thema und Stufe wählen, ausdrucken, fertig. Jeder Klick macht ein neues Blatt, die Lösungen stehen auf der zweiten Seite. Gratis, ohne Anmeldung und ohne E-Mail-Adresse.",
@@ -24,7 +24,7 @@ T = {
             ("So funktioniert es", [
                 "Öffne ein Thema, wähle eine Stufe und tippe auf <strong>Neues Blatt</strong>, bis dir das Blatt gefällt. Dann drucken.",
                 "Unten rechts trägt jedes Blatt eine Nummer, und auf der Lösungsseite steht dieselbe. So findest du auch bei zehn verschiedenen Blättern für eine Klasse die richtigen Lösungen.",
-                "Einstellungen und Nummer stehen in der Adresse der Seite. Mit einem Lesezeichen kommt genau dieses Blatt wieder.",
+                "Einstellungen und Nummer stehen in der Adresse der Seite. Mit einem Lesezeichen findest du genau dieses Blatt wieder.",
             ]),
             ("Für zu Hause und für die Schule", [
                 "Du darfst die Blätter für deine Familie oder deine Klasse drucken und kopieren. Sie entstehen in deinem Browser: Die Seite verschickt nichts, speichert nichts und zeigt keine Werbung.",
@@ -34,13 +34,13 @@ T = {
     },
     "pyramids": {
         "title": "Zahlenmauern: Arbeitsblätter gratis zum Ausdrucken, mit Lösungen | 8ctoMath",
-        "desc": "Zahlenmauern zum Ausdrucken in sechs Stufen: von Plus bis 10 über Mauern mit Lücken bis 1000 zu Knobelmauern. Jeder Klick ein neues Blatt, mit Lösungen, gratis.",
+        "desc": "Zahlenmauern zum Ausdrucken in sechs Stufen: nur Plus bis 10, mit Lücken bis 1000 oder als Knobelmauern. Jeder Klick ein neues Blatt, mit Lösungen, gratis.",
         "h1": "Zahlenmauern zum Ausdrucken",
         "intro": "In einer Zahlenmauer ist jeder Stein die Summe der beiden Steine darunter. Wähle eine Stufe, mach ein Blatt und druck es aus, mit oder ohne Lösungen.",
         "sections": [
             ("So geht eine Zahlenmauer", [
                 "Zwei Nachbarn werden zusammengezählt, und die Summe kommt auf den Stein darüber: Auf 3 und 4 liegt die 7.",
-                "Spannend wird es, wenn Steine fehlen. Liegt eine 12 auf einer 5 und einem leeren Stein, dann muss dort 12 − 5 = 7 stehen. Eine einzige Mauer übt also Plus auf dem Weg nach oben und Minus auf dem Weg nach unten.",
+                "Spannend wird es, wenn Steine fehlen. Liegt eine 12 auf einer 5 und einem leeren Stein, dann muss dort 12 − 5 = 7 stehen. Mit einer einzigen Mauer übt ein Kind also Plus auf dem Weg nach oben und Minus auf dem Weg nach unten.",
             ]),
             ("Die sechs Stufen", [[
                 "<strong>Stufe 1:</strong> drei Reihen, bis 10, nur Plus.",
@@ -63,10 +63,10 @@ T = {
         "h1": "Die Uhr lesen lernen: Arbeitsblätter",
         "intro": "Zwölf Uhren auf einem Blatt, von vollen Stunden bis auf die Minute genau. Kinder lesen die Zeit ab, schreiben sie in Worten oder zeichnen die Zeiger selbst ein.",
         "sections": [
-            ("Vier Aufgaben", [[
+            ("Vier Aufgabentypen", [[
                 "<strong>Uhrzeit ablesen:</strong> die Zeit in Ziffern aufschreiben, zum Beispiel 3:30 Uhr.",
-                "<strong>In Worten schreiben:</strong> «halb vier». Das geht bis zu den Fünferschritten.",
-                "<strong>Zeiger einzeichnen:</strong> Die Zeit steht da, das Zifferblatt ist leer.",
+                "<strong>In Worten schreiben:</strong> «halb vier». Das gibt es in den Stufen 1 bis 4, also bis zu den Fünferschritten.",
+                "<strong>Zeiger einzeichnen:</strong> Die Zeit steht da, auf der Uhr fehlen die Zeiger.",
                 "<strong>24 Stunden:</strong> beide Zeiten aufschreiben, die eine Uhr zeigen kann, zum Beispiel 3:30 und 15:30 Uhr.",
             ]]),
             ("Eine gute Reihenfolge", [
@@ -75,42 +75,42 @@ T = {
             ]),
             ("Wo Kinder stolpern", [[
                 "<strong>«Halb vier» ist nicht 4:30 Uhr.</strong> Auf Deutsch nennen wir die Stunde, die gerade voll wird: Von 3 bis 4 Uhr ist erst die Hälfte um.",
-                "<strong>Zehn vor vier wird zu 4:50 Uhr.</strong> Um 3:50 Uhr steht der kleine Zeiger fast bei der 4, aber die Stunde ist noch die 3.",
-                "<strong>Der kleine Zeiger wird genau auf die Zahl gezeichnet.</strong> Um halb vier steht er in der Mitte zwischen 3 und 4. Auf den Blättern steht er immer so wie auf einer echten Uhr.",
-            ], "Die Lösungen schreiben «Viertel nach drei» und «Viertel vor vier». In der Schweiz sagt man auch «Viertel ab drei», in Teilen Deutschlands und Österreichs «viertel vier» für 3:15 Uhr und «drei viertel vier» für 3:45 Uhr. Das ist genauso richtig."]),
+                "<strong>«Zehn vor vier» ist nicht 4:50 Uhr.</strong> Um 3:50 Uhr steht der kleine Zeiger fast bei der 4, aber es ist noch nicht vier Uhr.",
+                "<strong>Der kleine Zeiger zeigt nur zur vollen Stunde genau auf eine Zahl.</strong> Um halb vier steht er in der Mitte zwischen 3 und 4. Auf den Blättern steht er immer so wie auf einer echten Uhr.",
+            ], "In den Lösungen steht «Viertel nach drei» und «Viertel vor vier». In der Schweiz sagt man auch «Viertel ab drei», in Teilen Deutschlands und Österreichs «viertel vier» für 3:15 Uhr und «drei viertel vier» für 3:45 Uhr. Für 3:20 Uhr hört man auch «zehn vor halb vier», für 3:40 Uhr «zehn nach halb vier». Das alles ist genauso richtig."]),
         ],
     },
     "money": {
         "title": "Rechnen mit Geld: Arbeitsblätter mit Franken und Euro, mit Lösungen | 8ctoMath",
         "desc": "Arbeitsblätter zum Geld mit Schweizer Franken oder Euro: Münzen und Noten zählen, Rückgeld ausrechnen, Beträge zeichnen. Jeder Klick ein neues Blatt, mit Lösungen.",
         "h1": "Rechnen mit Geld: Arbeitsblätter zum Ausdrucken",
-        "intro": "Mit Schweizer Franken oder Euro, in vier Stufen. Kinder zählen Münzen und Noten, rechnen das Rückgeld aus oder zeichnen das Geld für einen Betrag.",
+        "intro": "Mit Schweizer Franken oder Euro, in vier Stufen. Kinder zählen Münzen und Noten (Scheine), rechnen das Rückgeld aus oder zeichnen das Geld für einen Betrag.",
         "sections": [
-            ("Drei Aufgaben", [[
+            ("Drei Aufgabentypen", [[
                 "<strong>Wie viel ist das?</strong> Münzen und Noten im Kästchen zusammenzählen.",
                 "<strong>Rückgeld:</strong> ein Preis und das Geld, mit dem du bezahlst. Wie viel bekommst du zurück?",
-                "<strong>Geld zeichnen:</strong> Nur der Betrag steht da. Oft gibt es mehrere Wege; die Lösungsseite zeigt den mit den wenigsten Münzen und Noten.",
+                "<strong>Geld zeichnen:</strong> Nur der Betrag steht da. Oft gibt es mehrere Möglichkeiten; die Lösungsseite zeigt die mit den wenigsten Münzen und Noten.",
             ]]),
             ("Zählen, ohne sich zu verzählen", [
                 "Fang mit dem grössten Wert an und geh der Reihe nach hinunter. Was gezählt ist, wird durchgestrichen.",
-                "Beim Rückgeld hilft Hinaufzählen statt Abziehen. Von 3.40 bis 5 Franken: 10 Rappen bis 3.50, noch 50 Rappen bis 4 Franken, noch 1 Franken bis 5. Das macht 1.60 Franken zurück.",
+                "Beim Rückgeld ist Ergänzen oft leichter als Abziehen. Von 3.40 bis 5 Franken: 10 Rappen bis 3.50, noch 50 Rappen bis 4 Franken, noch 1 Franken bis 5. Das ergibt 1.60 Franken Rückgeld.",
             ]),
             ("Münzen haben ihre Tücken", [[
                 "Auf dem Schweizer Fünfziger steht keine 50, sondern «1/2 Fr.». Auf den Blättern heisst er «½ Fr.». Er ist kleiner als der Zwanziger, obwohl er mehr wert ist.",
                 "Der Fünfer ist die kleinste Münze der Schweiz, im Wert wie in der Grösse. Darum enden die Preise auf den Franken-Blättern immer auf 0 oder 5 Rappen.",
                 "Beim Euro helfen die Farben: 1, 2 und 5 Cent sind kupferrot, 10, 20 und 50 Cent goldgelb, und die Münzen zu 1 und 2 Euro sind zweifarbig.",
-            ], "Die Münzen auf den Blättern sind einfache Zeichnungen und keine Abbildungen der echten. Ihre Grössen stimmen aber untereinander. Für eine zweite Runde eignet sich das Kleingeld aus dem Portemonnaie."]),
+            ], "Die Münzen auf den Blättern sind einfache Zeichnungen und keine Abbildungen der echten. Die Grössenverhältnisse stimmen aber. Für eine zweite Runde eignet sich das Kleingeld aus dem Portemonnaie."]),
         ],
     },
     "tables": {
-        "title": "Einmaleins: Arbeitsblätter mit deinen Reihen, gratis und mit Lösungen | 8ctoMath",
-        "desc": "Einmaleins-Arbeitsblätter zum Ausdrucken: Reihen von 1 bis 12 wählen, malnehmen, teilen, Lücken füllen oder die Tafel ausfüllen. Jeder Klick ein neues Blatt, mit Lösungen.",
+        "title": "Einmaleins: Arbeitsblätter zum Ausdrucken, gratis, mit Lösungen | 8ctoMath",
+        "desc": "Einmaleins zum Ausdrucken: Reihen von 1 bis 12 wählen, dann malnehmen, teilen oder Lücken füllen. Jeder Klick ein neues Arbeitsblatt, mit Lösungen, gratis.",
         "h1": "Einmaleins-Arbeitsblätter",
-        "intro": "Wähle eine Reihe oder mehrere, von 1 bis 12. Vierzig Aufgaben auf einem Blatt, bei jedem Klick neue, oder eine leere Tafel zum Ausfüllen.",
+        "intro": "Wähle eine Reihe oder mehrere, von 1 bis 12. Vierzig Aufgaben auf einem Blatt, bei jedem Klick neue, oder eine leere Einmaleins-Tafel zum Ausfüllen.",
         "sections": [
-            ("Fünf Aufgaben", [[
+            ("Fünf Aufgabentypen", [[
                 "<strong>Malnehmen:</strong> 7 · 8 = ?",
-                "<strong>Zahl fehlt:</strong> 7 · ? = 56",
+                "<strong>Fehlende Zahl:</strong> 7 · ? = 56",
                 "<strong>Teilen:</strong> 56 : 7 = ?",
                 "<strong>Gemischt:</strong> alle drei auf einem Blatt.",
                 "<strong>Tafel ausfüllen:</strong> links deine Reihen, oben die Zahlen von 1 bis 10.",
@@ -122,7 +122,7 @@ T = {
                     "<strong>6 ist eins mehr als 5:</strong> 5 · 7 = 35, noch eine 7 dazu gibt 42.",
                     "<strong>9 ist eins weniger als 10:</strong> 10 · 7 = 70, eine 7 weg gibt 63.",
                 ],
-                "Und jede Aufgabe zählt doppelt: Wer 3 · 8 kann, kann auch 8 · 3. Von den 100 Aufgaben im kleinen Einmaleins bleiben so nur 55 zu lernen.",
+                "Und fast jede Aufgabe zählt doppelt: Wer 3 · 8 kann, kann auch 8 · 3. Von den 100 Aufgaben im kleinen Einmaleins bleiben so nur 55 zu lernen.",
             ]),
             ("Lieber oft als lang", [
                 "Vierzig Aufgaben sind viel auf einmal. Schneide das Blatt in seine vier Spalten und mach eine pro Tag. Kreise ein, was lange gedauert hat, und frag am nächsten Tag nur das noch einmal ab.",
@@ -131,14 +131,14 @@ T = {
         ],
     },
     "card": {
-        "title": "Postenkarte Einmaleins: zehn Minuten, zum Ausdrucken | 8ctoMath",
-        "desc": "Postenkarte für die Primarschule zum Ausdrucken: ein Einmaleins-Posten für zehn Minuten mit Ziel, Ablauf, Zettel für jedes Kind und einer Variante ohne Gerät. Gratis.",
+        "title": "Einmaleins-Posten zum Ausdrucken: Karte fürs Stationenlernen | 8ctoMath",
+        "desc": "Einmaleins-Posten zum Ausdrucken, für Werkstatt oder Stationenlernen: zehn Minuten, mit Ziel, Ablauf, einem Zettel für jedes Kind und einer Variante ohne Gerät.",
         "h1": "Postenkarte: das Einmaleins-Rennen",
-        "intro": "Ein Posten für die Werkstatt oder die freie Arbeit: zehn Minuten, ein Kind oder zwei, mit oder ohne Tablet. Seite eins ist die Karte, Seite zwei hat vier Zettel zum Ausschneiden.",
+        "intro": "Ein Posten (eine Station) für die Werkstatt oder die Freiarbeit: zehn Minuten, ein Kind oder zwei, mit oder ohne Tablet. Seite eins ist die Karte, Seite zwei hat vier Zettel zum Ausschneiden.",
         "head": "Einmaleins-Rennen",
         "meta": ["10 Minuten", "1 oder 2 Kinder", "Einmaleins"],
         "aim_h": "Ziel", "aim": "Ich übe das Einmaleins und weiss, welche drei Aufgaben ich noch lernen will.",
-        "need_h": "Das brauchst du", "need": ["ein Tablet oder Handy mit der App 8ctoMath (die Gratis-Version genügt)", "einen Zettel und einen Bleistift"],
+        "need_h": "Das brauchst du", "need": ["ein Android-Tablet oder -Handy mit der App 8ctoMath (die Gratisversion genügt)", "einen Zettel und einen Bleistift"],
         "steps_h": "So geht es",
         "steps": [
             ("1 Min.", "Öffne 8ctoMath und wähle nur das Einmaleins."),
@@ -149,13 +149,13 @@ T = {
         "alt_h": "Ohne Gerät",
         "alt": "Arbeitet zu zweit mit einem Einmaleins-Blatt. Ein Kind hat die Lösungsseite und liest dreissig Aufgaben vor, das andere antwortet laut. Macht ein Zeichen bei den Aufgaben, die schwierig waren. Füllt dann den Zettel aus und tauscht die Rollen.",
         "easy_h": "Leichter oder schwieriger",
-        "easy": "Ohne Gerät wählst du die Reihen auf dem Blatt selbst: am Anfang 2, 5 und 10, später 7, 8 und 9. In der App passt sich die Stufe von allein dem Kind an.",
+        "easy": "Ohne Gerät nimmst du ein Blatt mit den Reihen, die zu dir passen: am Anfang 2, 5 und 10, später 7, 8 und 9. In der App passt sich dir die Stufe von allein an.",
         "slip_h": "Mein Einmaleins-Rennen", "slip_right": "Richtige Antworten:", "slip_of": "von 30",
         "slip_three": "Drei Aufgaben, die ich mir merken will:", "slip_trick": "Mein Trick für eine davon:",
         "sheet_link": "Einmaleins-Blätter: 8cto.net/de/arbeitsblaetter",
         "sections": [
             ("Für Lehrpersonen", [
-                "Die App läuft ohne Internet und ohne Konto, sie hat keine Werbung und kein Tracking. Der Posten braucht nur das Rennen, und das ist ohne Limit gratis.",
+                "Die App gibt es bei Google Play für Android-Tablets und -Handys. Sie läuft ohne Internet und ohne Konto, sie hat keine Werbung und kein Tracking. Das Rennen ist gratis, so oft die Kinder wollen.",
                 "Installiere die App vor der Stunde und öffne sie einmal, damit keine Zeit verloren geht.",
                 'Für die Variante ohne Gerät druckst du die <a href="{tables}">Einmaleins-Blätter</a> mit den Lösungen aus. Jedes Paar kann ein anderes Blatt bekommen.',
             ]),

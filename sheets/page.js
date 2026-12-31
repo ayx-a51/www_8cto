@@ -133,7 +133,7 @@
     if (kind === "pyramids") return E.pyramids(state.level, state.n);
     if (kind === "clocks") return E.clocks(state.level, state.task, state.n);
     if (kind === "money") return E.money(state.level, state.task, state.cur, state.n);
-    return state.task === "grid" ? E.grid(state.tables, state.n) : E.tables(state.tables, state.task, state.n);
+    return state.task === "grid" ? E.grid(state.tables, state.n, W.upTo) : E.tables(state.tables, state.task, state.n, W.upTo);
   }
 
   function show(renew) {
