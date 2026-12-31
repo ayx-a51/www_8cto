@@ -48,12 +48,12 @@ T = {
                 "<strong>Level 3:</strong> four rows, up to 100, adding only.",
                 "<strong>Level 4:</strong> four rows, up to 100, with gaps.",
                 "<strong>Level 5:</strong> four rows, up to 1000, with gaps.",
-                "<strong>Level 6:</strong> puzzles. Only the top and the two bottom corners are given.",
+                "<strong>Level 6:</strong> three rows, up to 100, as puzzles. Only the top and the two bottom corners are given.",
             ], "Every pyramid on these sheets has exactly one solution. In levels 1 to 5 it can be found one brick at a time, without guessing."]),
             ("Things to find out together", [[
-                "Make the middle number of a three-row base bigger by 1. What happens to the top? It grows by 2, because the middle number is counted twice.",
+                "Make the middle number in the base of a three-row pyramid bigger by 1. What happens to the top? It grows by 2, because the middle number is counted twice.",
                 "Swap two numbers in the base. Does the top stay the same?",
-                "How do you crack level 6? Take the two corners away from the top and halve what is left.",
+                "How do you crack level 6? Take the two corners away from the top and halve what is left: that is the middle number in the base.",
             ]]),
         ],
     },
@@ -95,7 +95,7 @@ T = {
                 "Begin with the largest coin or note and go down in size. Cross out each coin once it is counted.",
                 "For change, count up instead of taking away. From £3.40 to £5.00: 10p makes £3.50, another 50p makes £4.00, and £1 more makes £5.00. That is £1.60 back.",
             ]),
-            ("Coins have their tricks", [[
+            ("Coins can be tricky", [[
                 "In Britain, bigger does not mean worth more: a 2p coin is larger than a 10p, and the 5p is the smallest of all.",
                 "The US penny, nickel, dime and quarter show their value in words only, such as “one dime”, never as a number. The dime is worth more than the nickel and the penny, although it is smaller than both. On the sheets, the value is written on every coin.",
                 "Euro cents come in two colours, copper for 1, 2 and 5, gold for 10, 20 and 50. The 1 and 2 euro coins have two colours each.",
@@ -134,7 +134,7 @@ T = {
         "title": "Times tables activity for maths stations: printable card | 8ctoMath",
         "desc": "A printable station card for primary classes: a ten-minute times tables activity with an aim, steps, a slip for each child and a version without a device. Free.",
         "h1": "Station card: the times tables race",
-        "intro": "One station for a carousel or for independent work: ten minutes, one child or two, with or without a tablet. Page one is the card, page two has four slips to cut out.",
+        "intro": "One station for a carousel or for independent work: ten minutes, for one child or two with a tablet, or for a pair without one. Page one is the card, page two has four slips to cut out.",
         "head": "Times tables race",
         "meta": ["10 minutes", "1 or 2 children", "Times tables"],
         "aim_h": "Aim", "aim": "I can practise my times tables and say which three questions I still need to work on.",

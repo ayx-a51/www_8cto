@@ -48,12 +48,12 @@ T = {
                 "<strong>Niveau 3 :</strong> quatre étages, jusqu’à 100, uniquement des additions.",
                 "<strong>Niveau 4 :</strong> quatre étages, jusqu’à 100, à trous.",
                 "<strong>Niveau 5 :</strong> quatre étages, jusqu’à 1000, à trous.",
-                "<strong>Niveau 6 :</strong> des énigmes. Seuls le sommet et les deux coins du bas sont donnés.",
+                "<strong>Niveau 6 :</strong> trois étages, jusqu’à 100, sous forme d’énigmes. Seuls le sommet et les deux coins du bas sont donnés.",
             ], "Chaque pyramide de ces fiches a une seule solution. Aux niveaux 1 à 5, on la trouve brique par brique, sans deviner."]),
             ("À découvrir ensemble", [[
                 "Dans une pyramide à trois étages, augmentez de 1 le nombre du milieu, en bas. Que devient le sommet ? Il augmente de 2, car le nombre du milieu compte deux fois.",
                 "Échangez deux nombres du bas. Le sommet reste-t-il le même ?",
-                "Comment résoudre le niveau 6 ? Du nombre du sommet, soustrayez les deux nombres des coins, puis prenez la moitié du résultat.",
+                "Comment résoudre le niveau 6 ? Du nombre du sommet, soustrayez les deux nombres des coins, puis prenez la moitié du résultat : c’est le nombre du milieu, en bas.",
             ]]),
         ],
     },
@@ -61,7 +61,7 @@ T = {
         "title": "Lire l’heure : fiches gratuites à imprimer, avec corrigé | 8ctoMath",
         "desc": "Apprendre à lire l’heure : lire le cadran, dessiner les aiguilles, écrire l’heure en lettres. Une nouvelle fiche à chaque clic, avec les solutions.",
         "h1": "Apprendre à lire l’heure : fiches à imprimer",
-        "intro": "Douze horloges par page, des heures pleines jusqu’à la minute. Les enfants lisent l’heure, l’écrivent en lettres ou dessinent eux-mêmes les aiguilles.",
+        "intro": "Douze horloges par page, de l’heure pleine à la minute près. Les enfants lisent l’heure, l’écrivent en lettres ou dessinent eux-mêmes les aiguilles.",
         "sections": [
             ("Quatre exercices", [[
                 "<strong>Lire l’heure :</strong> l’écrire en chiffres, par exemple 3 h 30.",
@@ -134,7 +134,7 @@ T = {
         "title": "Atelier tables de multiplication : dix minutes, à imprimer | 8ctoMath",
         "desc": "Fiche d’atelier à imprimer : dix minutes sur les tables, avec objectif, déroulement, ticket pour chaque élève et variante sans écran. Gratuit.",
         "h1": "Fiche d’atelier : la course des tables",
-        "intro": "Un atelier tournant ou en autonomie : dix minutes, un ou deux élèves, avec ou sans tablette. La première page est la fiche, la deuxième contient quatre tickets à découper.",
+        "intro": "Un atelier tournant ou en autonomie : dix minutes, pour un ou deux élèves avec une tablette, ou pour deux élèves sans écran. La première page est la fiche, la deuxième contient quatre tickets à découper.",
         "head": "La course des tables",
         "meta": ["10 minutes", "1 ou 2 élèves", "Tables de multiplication"],
         "aim_h": "Objectif", "aim": "Je m’entraîne aux tables et je repère trois calculs que je veux encore apprendre.",
